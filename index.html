@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌿 O Cultivo do Açaí • Poster</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;family=Playfair+Display:wght@700&amp;display=swap');
+        
+        :root {
+            --purple: #4C1D95;
+            --green: #166534;
+        }
+        
+        body {
+            font-family: 'Inter', system_ui, sans-serif;
+        }
+        
+        .title-font {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-weight: 700;
+            letter-spacing: -2px;
+        }
+
+        .poster {
+            max-width: 1100px;
+            margin: 40px auto;
+            box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.4);
+            border-radius: 24px;
+            overflow: hidden;
+            background: linear-gradient(180deg, #2D1B4E 0%, #0F2A1F 100%);
+        }
+
+        .acai-gradient {
+            background: linear-gradient(135deg, #4C1D95, #166534);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .section-header {
+            position: relative;
+            display: inline-block;
+        }
+        
+        .section-header:after {
+            content: '';
+            position: absolute;
+            bottom: -8px;
+            left: 0;
+            width: 60%;
+            height: 3px;
+            background: linear-gradient(to right, #4C1D95, #166534);
+            border-radius: 9999px;
+        }
+
+        .info-card {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .info-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+        }
+
+        .step {
+            transition: all 0.3s ease;
+        }
+
+        .step:hover {
+            transform: scale(1.02);
+        }
+
+        .berry {
+            animation: float 3s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-15px); }
+        }
+
+        .print-btn {
+            transition: all 0.3s ease;
+        }
+        
+        .print-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 15px -3px rgb(76 29 149 / 0.3);
+        }
+
+        @media print {
+            .no-print {
+                display: none !important;
+            }
+            .poster {
+                box-shadow: none;
+                margin: 0;
+                max-width: 100%;
+            }
+        }
+    </style>
+</head>
+<body class="bg-zinc-950 py-8 px-4">
+    <div class="poster mx-auto bg-[#1A132B] text-white overflow-hidden">
+        
+        <!-- HEADER -->
+        <div class="relative px-12 pt-12 pb-10 bg-gradient-to-br from-[#2D1B4E] to-[#0F2A1F]">
+            <div class="flex items-center justify-between">
+                <div>
+                    <div class="flex items-center gap-x-3 mb-2">
+                        <div class="w-14 h-14 bg-white/10 backdrop-blur-md rounded-2xl flex items-center justify-center">
+                            <i class="fa-solid fa-seedling text-4xl text-emerald-400"></i>
+                        </div>
+                        <div>
+                            <span class="text-emerald-400 text-sm font-semibold tracking-[3px]">AMAZÔNIA BRASILEIRA</span>
+                        </div>
+                    </div>
+                    
+                    <h1 class="title-font text-7xl font-bold leading-none tracking-tighter">
+                        O CULTIVO<br>DO AÇAÍ
+                    </h1>
+                    <p class="text-3xl text-purple-300 mt-1 font-light">O Ouro Roxo da Amazônia</p>
+                </div>
+                
+                <div class="hidden md:block text-right">
+                    <div class="inline-flex items-center gap-x-2 bg-white/10 px-5 py-2 rounded-full text-sm">
+                        <i class="fa-solid fa-globe text-emerald-400"></i>
+                        <span class="font-medium">Pará • Amapá • Amazonas</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Decorative berries -->
+            <div class="absolute right-12 bottom-8 flex gap-x-1 opacity-30">
+                <i class="fa-solid fa-circle text-3xl text-purple-400 berry"></i>
+                <i class="fa-solid fa-circle text-2xl text-purple-400 berry" style="animation-delay: 0.8s"></i>
+                <i class="fa-solid fa-circle text-4xl text-purple-400 berry" style="animation-delay: 1.6s"></i>
+            </div>
+        </div>
+
+        <div class="px-12 pt-8 pb-12">
+            
+            <!-- INTRO -->
+            <div class="max-w-3xl mb-12">
+                <p class="text-xl text-zinc-300 leading-relaxed">
+                    O açaí é o fruto da palmeira <span class="font-semibold text-white">Euterpe oleracea</span>, 
+                    uma espécie nativa da Amazônia. Seu cultivo sustentável representa uma das 
+                    principais fontes de renda para milhares de famílias ribeirinhas e ajuda a 
+                    preservar a floresta em pé.
+                </p>
+            </div>
+
+            <!-- CONDIÇÕES IDEAIS -->
+            <div class="mb-14">
+                <div class="flex items-center gap-x-3 mb-6">
+                    <i class="fa-solid fa-cloud-sun text-3xl text-emerald-400"></i>
+                    <h2 class="section-header text-3xl font-semibold">Condições Ideais de Cultivo</h2>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                    <div class="info-card bg-white/5 border border-white/10 rounded-3xl p-6">
+                        <div class="flex items-center gap-x-4">
+                            <div class="w-12 h-12 bg-emerald-900/40 rounded-2xl flex items-center justify-center flex-shrink-0">
+                                <i class="fa-solid fa-temperature-high text-2xl text-emerald-400"></i>
+                            </div>
+                            <div>
+                                <div class="text-sm text-emerald-400 font-medium">TEMPERATURA</div>
+                                <div class="text-2xl font-semibold">24°C – 32°C</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="info-card bg-white/5 border border-white/10 rounded-3xl p-6">
+                        <div class="flex items-center gap-x-4">
+                            <div class="w-12 h-12 bg-emerald-900/40 rounded-2xl flex items-center justify-center flex-shrink-0">
+                                <i class="fa-solid fa-water text-2xl text-emerald-400"></i>
+                            </div>
+                            <div>
+                                <div class="text-sm text-em
